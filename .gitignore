@@ -1,0 +1,8 @@
+# Build results
+bin/
+obj/
+.vs/
+*.user
+
+# Command Code local state
+.commandcode/
